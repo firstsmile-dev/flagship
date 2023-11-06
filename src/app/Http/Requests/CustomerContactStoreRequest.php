@@ -22,6 +22,7 @@ class CustomerContactStoreRequest extends FormRequest
     public function rules(): array
     {
         return [
+            'customer_id' => ['required', 'integer', 'exists:customers,id'],
             'name'   => ['required', 'string'],
             'name_kana'      => ['nullable', 'string', 'max:255'],
             'tel_number'     => ['nullable', 'string', 'max:20', 'regex:/^[\d\-+\s]+$/'],
