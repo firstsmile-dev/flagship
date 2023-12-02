@@ -30,6 +30,13 @@ const Index = ({ customersPaginator, canAdmin }) => {
           新規登録
         </Link>
 
+        <Link
+          href={route('billing-addresses.index')}
+          className="btn btn-secondary u-mr-3"
+        >
+          請求先一覧へ
+        </Link>
+
         <KeywordSearchForm
           placeholder="取引先名, ヨミガナで検索"
           data={data}
